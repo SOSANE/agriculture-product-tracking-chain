@@ -13,15 +13,12 @@
   "dependencies": {
     "@metamask/providers": "^22.1.0",
     "@yudiel/react-qr-scanner": "^2.3.1",
-    "axios": "^1.8.4",
     "ethers": "^6.13.7",
-    "express-validator": "^7.2.1",
     "lucide-react": "^0.501.0",
     "qrcode": "^1.5.4",
     "react": "^19.0.0",
     "react-bootstrap": "^2.10.9",
     "react-dom": "^19.0.0",
-    "react-native": "^0.79.1",
     "react-router-dom": "^7.5.1",
     "react-toastify": "^11.0.5"
   },
@@ -44,6 +41,10 @@
     "eslint-plugin-prettier": "^5.5.4",
     "eslint-config-prettier": "^10.1.8",
     "vite": "^6.3.2"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "ws": "^8.23.0"
   },
   "packageManager": "npm@10.9.2"
 }
