@@ -12,8 +12,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "bcrypt": "^5.1.1",
-    "body-parser": "^2.2.0",
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
     "ethers": "^6.13.7",
@@ -23,12 +22,14 @@
     "helmet": "^8.1.0",
     "morgan": "^1.10.0",
     "pg": "^8.14.1",
-    "brace-expansion": "^1.1.12",
     "qrcode": "^1.5.4"
   },
   "type": "commonjs",
   "devDependencies": {
-    "nodemon": "^3.1.9",
-    "on-headers": "^1.1.0"
+    "nodemon": "^3.1.9"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8",
+    "ws": "^8.23.0"
   }
 }
