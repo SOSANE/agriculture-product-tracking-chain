@@ -1,6 +1,7 @@
-const {ethers} = require("hardhat");
+import { network } from "hardhat";
 
 async function main() {
+    const { ethers } = await network.create();
     const Agrichain = await ethers.getContractFactory("Agrichain");
     console.log("Deploying Agrichain Contract...");
     const agrichain = await Agrichain.deploy();
